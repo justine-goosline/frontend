@@ -1,23 +1,16 @@
 import { h, Component } from 'preact';
 
 import JSONTextArea from '../json_textarea';
+import { onChangeEvent } from '../util';
 
 export default class CallServiceAction extends Component {
   constructor() {
     super();
 
-    this.onChange = this.onChange.bind(this);
+    this.onChange = onChangeEvent.bind(this, 'action');
     this.serviceDataChanged = this.serviceDataChanged.bind(this);
   }
 
-  onChange(ev) {
-    this.props.onChange(this.props.index, {
-      ...this.props.action,
-      [ev.target.name]: ev.target.value
-    });
-  }
-
-  /* eslint-disable camelcase */
   serviceDataChanged(data) {
     this.props.onChange(this.props.index, {
       ...this.props.action,
@@ -41,8 +34,8 @@ export default class CallServiceAction extends Component {
           value={service}
           onChange={this.onChange}
         />
-        Service Data<br />
         <JSONTextArea
+          label="Service Data"
           value={data}
           onChange={this.serviceDataChanged}
         />
@@ -50,3 +43,10 @@ export default class CallServiceAction extends Component {
     );
   }
 }
+
+CallServiceAction.configKey = 'service';
+CallServiceAction.defaultConfig = {
+  alias: '',
+  service: '',
+  data: {}
+};
