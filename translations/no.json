@@ -458,7 +458,7 @@
                         },
                         "actions": {
                             "header": "Handlinger",
-                            "introduction": "Handlinger er det Home Assistant gjør når automatiseringen utløses.\n\n[Lær mer om handlinger.](https:\/\/home-assistant.io\/docs\/automation\/action\/)",
+                            "introduction": "Handlinger er det Home Assistant utfører når automatiseringen utløses.\n\n[Lær mer om handlinger.](https:\/\/home-assistant.io\/docs\/automation\/action\/)",
                             "add": "Legg til handling",
                             "duplicate": "Dupliser",
                             "delete": "Slett",
@@ -554,7 +554,7 @@
         "group": "Gruppe",
         "image_processing": "Bildebehandling",
         "input_boolean": "Angi boolsk",
-        "input_datetime": "Angi dato",
+        "input_datetime": "Angi datotid",
         "input_select": "Angi valg",
         "input_number": "Angi nummer",
         "input_text": "Angi tekst",
