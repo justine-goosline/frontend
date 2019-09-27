@@ -15,7 +15,7 @@ import { fireEvent } from "../../common/dom/fire_event";
 import { HaSwitch } from "../../components/ha-switch";
 
 @customElement("ha-force-narrow-row")
-class HaPushNotificationsRow extends LitElement {
+class HaForcedNarrowRow extends LitElement {
   @property() public hass!: HomeAssistant;
   @property() public narrow!: boolean;
 
@@ -49,6 +49,6 @@ class HaPushNotificationsRow extends LitElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    "ha-force-narrow-row": HaPushNotificationsRow;
+    "ha-force-narrow-row": HaForcedNarrowRow;
   }
 }
