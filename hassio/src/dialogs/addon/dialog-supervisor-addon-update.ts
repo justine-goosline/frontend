@@ -97,7 +97,7 @@ class DialogSupervisorAddonUpdate extends LitElement {
               <mwc-button @click=${this._update} slot="primaryAction">
                 Update
               </mwc-button>`
-          : html`<ha-circular-progress alt="Uploading" size="large" active>
+          : html`<ha-circular-progress alt="Updating" size="large" active>
               </ha-circular-progress>
               <p class="progress-text">
                 ${this._action === "update"
